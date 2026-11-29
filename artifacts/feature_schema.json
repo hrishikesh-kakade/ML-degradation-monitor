@@ -1,0 +1,132 @@
+{
+  "numeric": {
+    "Age": [
+      14.0,
+      55.0
+    ],
+    "Annual_Income": [
+      7534.161700000001,
+      167260.35360000047
+    ],
+    "Monthly_Inhand_Salary": [
+      531.9549999999998,
+      13868.640800000006
+    ],
+    "Num_Bank_Accounts": [
+      0.0,
+      10.0
+    ],
+    "Num_Credit_Card": [
+      1.0,
+      10.0
+    ],
+    "Interest_Rate": [
+      1.0,
+      34.0
+    ],
+    "Num_of_Loan": [
+      0.0,
+      9.0
+    ],
+    "Delay_from_due_date": [
+      0.0,
+      61.0
+    ],
+    "Num_of_Delayed_Payment": [
+      0.0,
+      25.0
+    ],
+    "Changed_Credit_Limit": [
+      -1.5299999999999998,
+      28.81
+    ],
+    "Num_Credit_Inquiries": [
+      0.0,
+      14.0
+    ],
+    "Outstanding_Debt": [
+      27.625600000000002,
+      4806.966900000001
+    ],
+    "Credit_Utilization_Ratio": [
+      22.72639321843776,
+      42.47399544718631
+    ],
+    "Credit_History_Age_Months": [
+      15.0,
+      394.0
+    ],
+    "Total_EMI_per_month": [
+      0.0,
+      482.17978316483214
+    ],
+    "Amount_invested_monthly": [
+      16.558700997046756,
+      988.5289679919998
+    ],
+    "Monthly_Balance": [
+      70.35485441804447,
+      1145.2141840340414
+    ],
+    "Debt_to_Income": [
+      0.00043465263191019013,
+      0.44618801957454746
+    ],
+    "EMI_to_Salary": [
+      0.0,
+      0.10384563667454165
+    ],
+    "Balance_to_Salary": [
+      0.011533103320063767,
+      0.5048761267216035
+    ],
+    "Num_Loan_Types": [
+      0.0,
+      9.0
+    ]
+  },
+  "categorical": {
+    "Occupation": [
+      "Accountant",
+      "Architect",
+      "Developer",
+      "Doctor",
+      "Engineer",
+      "Entrepreneur",
+      "Journalist",
+      "Lawyer",
+      "Manager",
+      "Mechanic",
+      "Media_Manager",
+      "Musician",
+      "Scientist",
+      "Teacher",
+      "Writer"
+    ],
+    "Credit_Mix": [
+      "Bad",
+      "Good",
+      "Standard",
+      "Unknown"
+    ],
+    "Payment_of_Min_Amount": [
+      "NM",
+      "No",
+      "Yes"
+    ],
+    "Payment_Behaviour": [
+      "High_spent_Large_value_payments",
+      "High_spent_Medium_value_payments",
+      "High_spent_Small_value_payments",
+      "Low_spent_Large_value_payments",
+      "Low_spent_Medium_value_payments",
+      "Low_spent_Small_value_payments",
+      "Unknown"
+    ]
+  },
+  "classes": [
+    "Poor",
+    "Standard",
+    "Good"
+  ]
+}

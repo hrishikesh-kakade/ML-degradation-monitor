@@ -1,0 +1,5 @@
+month_idx,month,features,raw_significant,fdr_significant,drifted,drift_share,mean_psi,high_severity
+5,May,25,4,2,0,0.0,0.0017786776471644164,0
+6,June,25,4,4,0,0.0,0.0030873720210008145,0
+7,July,25,4,4,0,0.0,0.004868214595879043,0
+8,August,25,6,4,1,0.04,0.006968306429031203,0

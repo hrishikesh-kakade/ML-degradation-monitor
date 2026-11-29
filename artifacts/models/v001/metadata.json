@@ -1,0 +1,68 @@
+{
+  "model_type": "hist_gb",
+  "data_source": "kaggle file: data/raw/train.csv",
+  "train_months": [
+    1,
+    2,
+    3
+  ],
+  "val_months": [
+    4
+  ],
+  "baseline": {
+    "n": 12500,
+    "accuracy": 0.73448,
+    "macro_f1": 0.7277322301201284,
+    "balanced_accuracy": 0.7453834937751361,
+    "roc_auc": 0.836174015208177,
+    "log_loss": 1.137366721588542,
+    "recall_Poor": 0.7989100817438692,
+    "precision_Poor": 0.7266418835192069,
+    "recall_Standard": 0.695195427158968,
+    "precision_Standard": 0.7897507897507897,
+    "recall_Good": 0.7420449724225711,
+    "precision_Good": 0.6320925189736176
+  },
+  "data_fingerprint": "e4cd50bedc0b",
+  "thresholds": {
+    "f1_drop": 0.03,
+    "auc_drop": 0.02,
+    "critical_mult": 2.0,
+    "alpha": 0.05,
+    "psi_moderate": 0.1,
+    "psi_high": 0.25,
+    "drift_share_watch": 0.25,
+    "bootstrap": 200
+  },
+  "synthetic": false,
+  "version": "v001",
+  "created_utc": "2026-11-28T14:02:07+00:00",
+  "sklearn_version": "1.9.1",
+  "features": [
+    "Age",
+    "Annual_Income",
+    "Monthly_Inhand_Salary",
+    "Num_Bank_Accounts",
+    "Num_Credit_Card",
+    "Interest_Rate",
+    "Num_of_Loan",
+    "Delay_from_due_date",
+    "Num_of_Delayed_Payment",
+    "Changed_Credit_Limit",
+    "Num_Credit_Inquiries",
+    "Outstanding_Debt",
+    "Credit_Utilization_Ratio",
+    "Credit_History_Age_Months",
+    "Total_EMI_per_month",
+    "Amount_invested_monthly",
+    "Monthly_Balance",
+    "Debt_to_Income",
+    "EMI_to_Salary",
+    "Balance_to_Salary",
+    "Num_Loan_Types",
+    "Occupation",
+    "Credit_Mix",
+    "Payment_of_Min_Amount",
+    "Payment_Behaviour"
+  ]
+}

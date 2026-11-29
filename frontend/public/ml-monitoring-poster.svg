@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" fill="none">
+  <defs>
+    <linearGradient id="background" x1="72" y1="25" x2="1093" y2="562" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101A35"/>
+      <stop offset=".55" stop-color="#182D59"/>
+      <stop offset="1" stop-color="#312B69"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="622" y1="89" x2="1084" y2="468" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#233B6A"/>
+      <stop offset="1" stop-color="#202B58"/>
+    </linearGradient>
+    <linearGradient id="blueLine" x1="699" y1="342" x2="1044" y2="219" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#53C7FF"/>
+      <stop offset="1" stop-color="#8B9BFF"/>
+    </linearGradient>
+    <linearGradient id="violetLine" x1="698" y1="367" x2="1046" y2="304" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B490FF"/>
+      <stop offset="1" stop-color="#E18EFF"/>
+    </linearGradient>
+    <linearGradient id="area" x1="858" y1="209" x2="858" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5ABFFF" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#5ABFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(1 300 -388 1 1010 63)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8765FF" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#8765FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#AFC6FF" fill-opacity=".12"/>
+    </pattern>
+    <filter id="shadow" x="581" y="58" width="568" height="460" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="16"/>
+      <feGaussianBlur stdDeviation="18"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.02 0 0 0 0 0.04 0 0 0 0 0.12 0 0 0 0.3 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="560" rx="26" fill="url(#background)"/>
+  <rect width="1200" height="560" rx="26" fill="url(#glow)"/>
+  <rect width="1200" height="560" rx="26" fill="url(#dots)"/>
+  <circle cx="1130" cy="70" r="150" fill="#7B65F5" fill-opacity=".07"/>
+  <circle cx="75" cy="535" r="220" fill="#39BDF8" fill-opacity=".05"/>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <rect x="76" y="76" width="196" height="34" rx="17" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".14"/>
+    <circle cx="95" cy="93" r="4" fill="#61DDB4"/>
+    <text x="109" y="98" fill="#C5D8FF" font-size="12" font-weight="700" letter-spacing="1.5">ML MODEL MONITORING</text>
+
+    <text x="76" y="185" fill="#FFFFFF" font-size="43" font-weight="700" letter-spacing="-1.4">See model health</text>
+    <text x="76" y="239" fill="#FFFFFF" font-size="43" font-weight="700" letter-spacing="-1.4">with greater clarity.</text>
+    <text x="78" y="286" fill="#C4D1EC" font-size="17">Performance trends, drift signals, and model status</text>
+    <text x="78" y="313" fill="#C4D1EC" font-size="17">together in one monitoring view.</text>
+
+    <g transform="translate(78 376)">
+      <circle cx="8" cy="8" r="7" fill="#53C7FF" fill-opacity=".2"/>
+      <circle cx="8" cy="8" r="3" fill="#53C7FF"/>
+      <text x="24" y="12" fill="#E0E9FF" font-size="13" font-weight="600">Performance</text>
+      <circle cx="151" cy="8" r="7" fill="#B490FF" fill-opacity=".2"/>
+      <circle cx="151" cy="8" r="3" fill="#B490FF"/>
+      <text x="167" y="12" fill="#E0E9FF" font-size="13" font-weight="600">Data drift</text>
+      <circle cx="279" cy="8" r="7" fill="#61DDB4" fill-opacity=".2"/>
+      <circle cx="279" cy="8" r="3" fill="#61DDB4"/>
+      <text x="295" y="12" fill="#E0E9FF" font-size="13" font-weight="600">Model health</text>
+    </g>
+    <path d="M78 443H432" stroke="#FFFFFF" stroke-opacity=".14"/>
+    <text x="78" y="477" fill="#8EA4CE" font-size="12" font-weight="600" letter-spacing="1.2">OBSERVE</text>
+    <path d="M153 472H184" stroke="#7088B6" stroke-width="1.5"/>
+    <text x="199" y="477" fill="#8EA4CE" font-size="12" font-weight="600" letter-spacing="1.2">UNDERSTAND</text>
+    <path d="M310 472H341" stroke="#7088B6" stroke-width="1.5"/>
+    <text x="356" y="477" fill="#8EA4CE" font-size="12" font-weight="600" letter-spacing="1.2">RESPOND</text>
+
+    <g filter="url(#shadow)">
+      <rect x="635" y="94" width="460" height="376" rx="20" fill="url(#panel)" stroke="#B8CBFF" stroke-opacity=".19"/>
+      <rect x="636" y="95" width="458" height="374" rx="19" fill="url(#dots)" fill-opacity=".48"/>
+    </g>
+    <text x="671" y="133" fill="#EAF0FF" font-size="13" font-weight="700" letter-spacing=".8">MODEL SIGNALS</text>
+    <rect x="987" y="113" width="78" height="25" rx="12.5" fill="#61DDB4" fill-opacity=".12"/>
+    <circle cx="1001" cy="125.5" r="3" fill="#61DDB4"/>
+    <text x="1010" y="129" fill="#9DE9D0" font-size="10" font-weight="700" letter-spacing=".7">TRACKING</text>
+    <path d="M671 153H1059" stroke="#D3DEFF" stroke-opacity=".12"/>
+
+    <text x="671" y="183" fill="#AFC0E5" font-size="10" font-weight="700" letter-spacing="1.1">PERFORMANCE TREND</text>
+    <text x="1008" y="183" fill="#AFC0E5" font-size="10" text-anchor="end">TIME</text>
+    <g stroke="#D5E0FF" stroke-opacity=".1">
+      <path d="M671 211H1059"/>
+      <path d="M671 252H1059"/>
+      <path d="M671 293H1059"/>
+      <path d="M671 334H1059"/>
+      <path d="M735 197V347"/>
+      <path d="M817 197V347"/>
+      <path d="M899 197V347"/>
+      <path d="M981 197V347"/>
+    </g>
+    <path d="M684 318C719 306 727 282 757 290C788 298 796 253 828 264C861 276 872 230 902 240C931 249 952 216 978 226C1000 234 1021 206 1046 213V348H684V318Z" fill="url(#area)"/>
+    <path d="M684 318C719 306 727 282 757 290C788 298 796 253 828 264C861 276 872 230 902 240C931 249 952 216 978 226C1000 234 1021 206 1046 213" stroke="url(#blueLine)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M684 330C713 323 734 333 757 321C781 308 803 322 828 310C850 299 876 312 902 297C927 283 950 301 978 286C1001 274 1024 286 1046 270" stroke="url(#violetLine)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 7"/>
+    <circle cx="902" cy="240" r="7" fill="#53C7FF" fill-opacity=".2"/>
+    <circle cx="902" cy="240" r="3.5" fill="#B9E8FF"/>
+    <path d="M902 232V205" stroke="#B9E8FF" stroke-opacity=".4" stroke-dasharray="3 4"/>
+    <rect x="870" y="190" width="64" height="20" rx="10" fill="#294777"/>
+    <text x="902" y="204" fill="#D9EEFF" font-size="9" font-weight="600" text-anchor="middle">SIGNAL</text>
+
+    <path d="M671 370H1059" stroke="#D3DEFF" stroke-opacity=".12"/>
+    <text x="671" y="395" fill="#AFC0E5" font-size="10" font-weight="700" letter-spacing="1">DRIFT &amp; HEALTH INDICATORS</text>
+    <g transform="translate(671 412)">
+      <rect width="116" height="34" rx="8" fill="#FFFFFF" fill-opacity=".055"/>
+      <circle cx="15" cy="17" r="4" fill="#53C7FF"/>
+      <text x="27" y="21" fill="#DBE6FF" font-size="10" font-weight="600">Distribution</text>
+      <rect x="128" width="116" height="34" rx="8" fill="#FFFFFF" fill-opacity=".055"/>
+      <circle cx="143" cy="17" r="4" fill="#B490FF"/>
+      <text x="155" y="21" fill="#DBE6FF" font-size="10" font-weight="600">Feature shift</text>
+      <rect x="256" width="132" height="34" rx="8" fill="#FFFFFF" fill-opacity=".055"/>
+      <circle cx="271" cy="17" r="4" fill="#61DDB4"/>
+      <text x="283" y="21" fill="#DBE6FF" font-size="10" font-weight="600">Model status</text>
+    </g>
+  </g>
+</svg>

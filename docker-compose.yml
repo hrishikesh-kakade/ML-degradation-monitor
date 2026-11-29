@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    ports: ["8000:8000"]          # UI + API on http://localhost:8000
+    environment:
+      ENVIRONMENT: development    # use "production" only behind HTTPS (cookies become Secure)
+      DATABASE_URL: sqlite:////app/data/app.db
+    volumes:
+      - ./data:/app/data
+      - ./artifacts:/app/artifacts
+      - ./reports:/app/reports
